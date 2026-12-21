@@ -1,0 +1,1242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ANYORDERS - Shop products and order delicious food from one place.">
+    <title>ANYORDERS | Shop. Eat. Enjoy.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= MAIN WEBSITE ================= -->
+
+    <div id="homePage">
+
+        <!-- HEADER -->
+
+        <header class="navbar">
+
+            <a href="#" class="logo" aria-label="ANYORDERS home">
+                ANY<span>ORDERS</span>
+            </a>
+
+            <div class="location-info">
+                <span>Delivering to</span>
+                <strong>Coimbatore 641001</strong>
+            </div>
+
+            <div class="search-container">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search products, food and more..."
+                    aria-label="Search ANYORDERS"
+                >
+                <button id="searchButton" type="button">Search</button>
+            </div>
+
+            <nav class="nav-actions">
+
+                <a href="#" id="loginLink">Login</a>
+
+                <a href="#" id="profileLink">Profile</a>
+
+                <a href="#" id="ordersLink">Orders</a>
+
+                <a href="#" id="cartLink">
+                    Cart
+                    <span id="cartCount">0</span>
+                </a>
+
+            </nav>
+
+        </header>
+
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-label">WELCOME TO ANYORDERS</span>
+
+                <h1>
+                    Everything You Need.
+                    <br>
+                    All in One Place.
+                </h1>
+
+                <p>
+                    Shop your favourite products and enjoy delicious
+                    food delivered to your doorstep. One platform,
+                    endless possibilities.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="shop-btn" type="button">
+                        Explore Shopping
+                    </button>
+
+                    <button class="food-btn" type="button">
+                        Order Food
+                    </button>
+
+                </div>
+
+                <div class="hero-highlights">
+                    <span>✓ Easy Shopping</span>
+                    <span>✓ Delicious Food</span>
+                    <span>✓ One Platform</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICE SHORTCUTS -->
+
+        <section class="service-shortcuts">
+
+            <div class="service-card shopping-service">
+
+                <div class="service-icon">🛍️</div>
+
+                <div>
+                    <h3>Online Shopping</h3>
+                    <p>Discover products for everyday life.</p>
+                    <a href="#shopping">Explore products →</a>
+                </div>
+
+            </div>
+
+            <div class="service-card food-service">
+
+                <div class="service-icon">🍔</div>
+
+                <div>
+                    <h3>Food Delivery</h3>
+                    <p>Find delicious food and favourite restaurants.</p>
+                    <a href="#food">Explore food →</a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORIES -->
+
+        <section class="categories" id="categories">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">EXPLORE MORE</span>
+                    <h2>Browse Categories</h2>
+                    <p>Find exactly what you are looking for.</p>
+                </div>
+
+            </div>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+                    <div class="category-emoji">📱</div>
+                    <h3>Electronics</h3>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-emoji">👕</div>
+                    <h3>Fashion</h3>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-emoji">🏠</div>
+                    <h3>Home & Living</h3>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-emoji">💻</div>
+                    <h3>Computers</h3>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-emoji">🍕</div>
+                    <h3>Pizza</h3>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-emoji">🍔</div>
+                    <h3>Burgers</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOPPING SECTION -->
+
+        <section class="shopping-section" id="shopping">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">SHOP YOUR FAVOURITES</span>
+                    <h2>Discover Products</h2>
+                    <p>Explore our collection of popular products.</p>
+                </div>
+
+                <span class="section-tag">SHOPPING</span>
+
+            </div>
+
+
+            <!-- PRODUCT FILTERS -->
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-category="all">
+                    All Products
+                </button>
+
+                <button class="filter-btn" data-category="electronics">
+                    Electronics
+                </button>
+
+                <button class="filter-btn" data-category="fashion">
+                    Fashion
+                </button>
+
+                <button class="filter-btn" data-category="home">
+                    Home & Living
+                </button>
+
+                <button class="filter-btn" data-category="accessories">
+                    Accessories
+                </button>
+
+            </div>
+
+
+            <!-- PRODUCT GRID -->
+
+            <div class="product-grid">
+
+                <!-- PRODUCT 1 -->
+
+                <article class="product-card" data-category="electronics">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80"
+                            alt="Wireless headphones"
+                        >
+                        <span class="product-badge">Popular</span>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Electronics</span>
+
+                        <h3>Wireless Headphones</h3>
+
+                        <div class="product-rating">★★★★★ <span>4.8</span></div>
+
+                        <div class="price">₹<strong>1999</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 2 -->
+
+                <article class="product-card" data-category="electronics">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80"
+                            alt="Smart watch"
+                        >
+                        <span class="product-badge">Trending</span>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Electronics</span>
+
+                        <h3>Smart Watch</h3>
+
+                        <div class="product-rating">★★★★★ <span>4.7</span></div>
+
+                        <div class="price">₹<strong>2499</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 3 -->
+
+                <article class="product-card" data-category="fashion">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+                            alt="Cotton T-shirt"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Fashion</span>
+
+                        <h3>Premium Cotton T-Shirt</h3>
+
+                        <div class="product-rating">★★★★☆ <span>4.5</span></div>
+
+                        <div class="price">₹<strong>799</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 4 -->
+
+                <article class="product-card" data-category="electronics">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+                            alt="Sports shoes"
+                        >
+                        <span class="product-badge">Popular</span>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Fashion</span>
+
+                        <h3>Sports Sneakers</h3>
+
+                        <div class="product-rating">★★★★★ <span>4.6</span></div>
+
+                        <div class="price">₹<strong>1799</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 5 -->
+
+                <article class="product-card" data-category="home">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80"
+                            alt="Modern table lamp"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Home & Living</span>
+
+                        <h3>Modern Table Lamp</h3>
+
+                        <div class="product-rating">★★★★☆ <span>4.4</span></div>
+
+                        <div class="price">₹<strong>1299</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 6 -->
+
+                <article class="product-card" data-category="accessories">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=600&q=80"
+                            alt="Fashion handbag"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Accessories</span>
+
+                        <h3>Premium Handbag</h3>
+
+                        <div class="product-rating">★★★★★ <span>4.8</span></div>
+
+                        <div class="price">₹<strong>1599</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 7 -->
+
+                <article class="product-card" data-category="electronics">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=600&q=80"
+                            alt="Bluetooth headphones"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Electronics</span>
+
+                        <h3>Bluetooth Headset</h3>
+
+                        <div class="product-rating">★★★★☆ <span>4.5</span></div>
+
+                        <div class="price">₹<strong>999</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PRODUCT 8 -->
+
+                <article class="product-card" data-category="home">
+
+                    <div class="product-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=600&q=80"
+                            alt="Home decoration"
+                        >
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">Home & Living</span>
+
+                        <h3>Home Decor Collection</h3>
+
+                        <div class="product-rating">★★★★★ <span>4.7</span></div>
+
+                        <div class="price">₹<strong>1199</strong></div>
+
+                        <button class="add-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOD DELIVERY SECTION -->
+
+        <section class="food-section" id="food">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-eyebrow">HUNGRY? WE'VE GOT YOU</span>
+                    <h2>Explore Delicious Food</h2>
+                    <p>Order your favourites from our food collection.</p>
+                </div>
+
+                <span class="section-tag food-tag">FOOD DELIVERY</span>
+
+            </div>
+
+
+            <!-- FOOD FILTERS -->
+
+            <div class="filter-buttons">
+
+                <button class="food-filter active" data-food-category="all">
+                    All Food
+                </button>
+
+                <button class="food-filter" data-food-category="biryani">
+                    Biryani
+                </button>
+
+                <button class="food-filter" data-food-category="pizza">
+                    Pizza
+                </button>
+
+                <button class="food-filter" data-food-category="burger">
+                    Burgers
+                </button>
+
+                <button class="food-filter" data-food-category="dessert">
+                    Desserts
+                </button>
+
+            </div>
+
+
+            <!-- FOOD GRID -->
+
+            <div class="food-grid">
+
+
+                <!-- FOOD 1 -->
+
+                <article class="restaurant-card" data-food-category="biryani">
+
+                    <img
+    src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=900&q=85"
+    alt="Chicken Biryani"
+    loading="lazy"
+                    >
+
+                    <div class="food-details">
+
+                        <span class="food-category">INDIAN FOOD</span>
+
+                        <h3 class="food-name">Chicken Biryani</h3>
+
+                        <p>Authentic and flavourful biryani.</p>
+
+                        <div class="food-meta">
+                            <span>⭐ 4.8</span>
+                            <span>30-40 min</span>
+                        </div>
+
+                        <div class="food-price">₹<strong>220</strong></div>
+
+                        <button class="food-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FOOD 2 -->
+
+                <article class="restaurant-card" data-food-category="pizza">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+                        alt="Cheese pizza"
+                    >
+
+                    <div class="food-details">
+
+                        <span class="food-category">ITALIAN FOOD</span>
+
+                        <h3 class="food-name">Cheese Pizza</h3>
+
+                        <p>Freshly baked cheesy pizza.</p>
+
+                        <div class="food-meta">
+                            <span>⭐ 4.7</span>
+                            <span>25-35 min</span>
+                        </div>
+
+                        <div class="food-price">₹<strong>299</strong></div>
+
+                        <button class="food-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FOOD 3 -->
+
+                <article class="restaurant-card" data-food-category="burger">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                        alt="Classic burger"
+                    >
+
+                    <div class="food-details">
+
+                        <span class="food-category">FAST FOOD</span>
+
+                        <h3 class="food-name">Classic Burger</h3>
+
+                        <p>Juicy burger with fresh ingredients.</p>
+
+                        <div class="food-meta">
+                            <span>⭐ 4.6</span>
+                            <span>20-30 min</span>
+                        </div>
+
+                        <div class="food-price">₹<strong>149</strong></div>
+
+                        <button class="food-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FOOD 4 -->
+
+                <article class="restaurant-card" data-food-category="dessert">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80"
+                        alt="Ice cream dessert"
+                    >
+
+                    <div class="food-details">
+
+                        <span class="food-category">DESSERT</span>
+
+                        <h3 class="food-name">Ice Cream Sundae</h3>
+
+                        <p>Delicious creamy dessert.</p>
+
+                        <div class="food-meta">
+                            <span>⭐ 4.9</span>
+                            <span>15-25 min</span>
+                        </div>
+
+                        <div class="food-price">₹<strong>120</strong></div>
+
+                        <button class="food-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FOOD 5 -->
+
+                <article class="restaurant-card" data-food-category="biryani">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=600&q=80"
+                        alt="Vegetable biryani"
+                    >
+
+                    <div class="food-details">
+
+                        <span class="food-category">INDIAN FOOD</span>
+
+                        <h3 class="food-name">Veg Biryani</h3>
+
+                        <p>Traditional vegetable biryani.</p>
+
+                        <div class="food-meta">
+                            <span>⭐ 4.5</span>
+                            <span>25-35 min</span>
+                        </div>
+
+                        <div class="food-price">₹<strong>160</strong></div>
+
+                        <button class="food-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- FOOD 6 -->
+
+                <article class="restaurant-card" data-food-category="pizza">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=600&q=80"
+                        alt="Vegetable pizza"
+                    >
+
+                    <div class="food-details">
+
+                        <span class="food-category">ITALIAN FOOD</span>
+
+                        <h3 class="food-name">Veg Supreme Pizza</h3>
+
+                        <p>Loaded with vegetables and cheese.</p>
+
+                        <div class="food-meta">
+                            <span>⭐ 4.7</span>
+                            <span>25-35 min</span>
+                        </div>
+
+                        <div class="food-price">₹<strong>279</strong></div>
+
+                        <button class="food-cart-btn" type="button">
+                            Add to Cart
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROMOTIONAL BANNER -->
+
+        <section class="promo-banner">
+
+            <div>
+                <span class="section-eyebrow">THE ANYORDERS EXPERIENCE</span>
+                <h2>Shopping and Food. Together.</h2>
+                <p>
+                    Your everyday shopping and food ordering experience
+                    made simple.
+                </p>
+            </div>
+
+            <div class="promo-symbol">🛍️ 🍕</div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+
+                    <h2>ANY<span>ORDERS</span></h2>
+
+                    <p>
+                        Your one-stop destination for shopping
+                        and food delivery.
+                    </p>
+
+                    <p class="footer-tagline">SHOP • EAT • ENJOY</p>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <a href="#homePage">Home</a>
+                    <a href="#shopping">Shopping</a>
+                    <a href="#food">Food Delivery</a>
+                    <a href="#categories">Categories</a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3>My Account</h3>
+
+                    <a href="#" id="footerLoginLink">Login</a>
+                    <a href="#" id="footerOrdersLink">My Orders</a>
+                    <a href="#" id="footerCartLink">Shopping Cart</a>
+
+                </div>
+
+
+                <div class="footer-links">
+
+                    <h3>Customer Support</h3>
+
+                    <p>Need assistance?</p>
+                    <p>Email: support@anyorders.example</p>
+                    <p>Customer service</p>
+
+                </div>
+
+            </div>
+
+
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 ANYORDERS. All rights reserved.
+                </p>
+
+                <p>Made for a better shopping experience.</p>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <!-- ================= CART SECTION ================= -->
+
+    <section id="cartSection" style="display:none;">
+
+        <h2>🛒 Your Shopping Cart</h2>
+
+        <p>Review your selected products and food items.</p>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-summary">
+
+            <p>
+                <span>Total Items</span>
+                <strong id="cartTotalItems">0</strong>
+            </p>
+
+            <p>
+                <span>Subtotal</span>
+                <strong id="cartSubtotal">₹0</strong>
+            </p>
+
+            <p>
+                <span>Total Amount</span>
+                <strong id="cartTotal">₹0</strong>
+            </p>
+
+        </div>
+
+        <div class="cart-actions">
+
+            <button id="checkoutBtn" type="button">
+                Proceed to Checkout
+            </button>
+
+            <button id="clearCartBtn" type="button">
+                Clear Cart
+            </button>
+
+            <button id="closeCartBtn" type="button">
+                Continue Shopping
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CHECKOUT SECTION ================= -->
+
+    <section id="checkoutSection" style="display:none;">
+
+        <h2>Complete Your Order</h2>
+
+        <p>Please enter your delivery details.</p>
+
+        <div class="order-summary">
+
+            <h3>Order Summary</h3>
+
+            <div id="checkoutOrderItems"></div>
+
+            <p>
+                <strong>Total Amount:</strong>
+                <strong id="checkoutTotal">₹0</strong>
+            </p>
+
+        </div>
+
+
+        <form id="checkoutForm">
+
+            <label for="customerName">
+                Full Name
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your full name"
+                    required
+                >
+            </label>
+
+
+            <label for="customerPhone">
+                Phone Number
+                <input
+                    type="tel"
+                    id="customerPhone"
+                    placeholder="10-digit mobile number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+            </label>
+
+
+            <label for="customerAddress">
+                Delivery Address
+                <textarea
+                    id="customerAddress"
+                    placeholder="Enter your complete address"
+                    rows="3"
+                    required
+                ></textarea>
+            </label>
+
+
+            <label for="customerCity">
+                City
+                <input
+                    type="text"
+                    id="customerCity"
+                    placeholder="Enter your city"
+                    required
+                >
+            </label>
+
+
+            <label for="customerState">
+                State
+                <input
+                    type="text"
+                    id="customerState"
+                    placeholder="Enter your state"
+                    required
+                >
+            </label>
+
+
+            <label for="customerPincode">
+                PIN Code
+                <input
+                    type="text"
+                    id="customerPincode"
+                    placeholder="6-digit PIN code"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    required
+                >
+            </label>
+
+
+            <label for="paymentMethod">
+                Payment Method
+
+                <select id="paymentMethod" required>
+
+                    <option value="">Select Payment Method</option>
+                    <option value="Cash on Delivery">Cash on Delivery</option>
+                    <option value="UPI">UPI (Demo)</option>
+                    <option value="Card">Debit / Credit Card (Demo)</option>
+
+                </select>
+
+            </label>
+
+
+            <button type="submit">
+                Place Order
+            </button>
+
+            <button type="button" id="cancelCheckoutBtn">
+                Back to Cart
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- ================= ORDER CONFIRMATION ================= -->
+
+    <section id="orderConfirmation" style="display:none;">
+
+        <div class="confirmation-icon">✓</div>
+
+        <h2>Order Placed Successfully!</h2>
+
+        <p>Thank you for choosing ANYORDERS.</p>
+
+        <p>
+            Order ID:
+            <strong id="orderId"></strong>
+        </p>
+
+        <p>
+            Customer:
+            <strong id="confirmationCustomer"></strong>
+        </p>
+
+        <p>
+            Total:
+            <strong id="confirmationTotal"></strong>
+        </p>
+
+        <p>
+            Payment:
+            <strong id="confirmationPayment"></strong>
+        </p>
+
+        <button id="viewMyOrdersBtn" type="button">
+            View My Orders
+        </button>
+
+        <button id="continueShoppingBtn" type="button">
+            Continue Shopping
+        </button>
+
+    </section>
+
+
+    <!-- ================= ACCOUNT DASHBOARD ================= -->
+
+    <section id="accountSection" style="display:none;">
+
+        <div class="account-header">
+
+            <div id="profileAvatar">U</div>
+
+            <div>
+                <span class="section-eyebrow">MY ACCOUNT</span>
+                <h2 id="profileName">User</h2>
+                <p id="profileEmail">user@example.com</p>
+            </div>
+
+        </div>
+
+
+        <div class="account-tabs">
+
+            <button
+                class="account-tab active"
+                data-tab="profileTab"
+                type="button"
+            >
+                My Profile
+            </button>
+
+            <button
+                class="account-tab"
+                data-tab="ordersTab"
+                type="button"
+            >
+                My Orders
+            </button>
+
+        </div>
+
+
+        <div id="profileTab" class="account-panel">
+
+            <h3>Profile Information</h3>
+
+            <p><strong>Name:</strong> <span id="profileNameDetails"></span></p>
+
+            <p><strong>Email:</strong> <span id="profileEmailDetails"></span></p>
+
+            <p>Welcome to your ANYORDERS account.</p>
+
+        </div>
+
+
+        <div id="ordersTab" class="account-panel" style="display:none;">
+
+            <h3>My Orders</h3>
+
+            <p>View your previously placed orders here.</p>
+
+            <div id="myOrdersList"></div>
+
+        </div>
+
+
+        <div class="account-actions">
+
+            <button id="accountLogoutBtn" type="button">
+                Logout
+            </button>
+
+            <button id="backToHomeBtn" type="button">
+                Back to Home
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= LOGIN / REGISTER MODAL ================= -->
+
+    <div id="authModal">
+
+        <div class="auth-box">
+
+            <button
+                id="closeAuthBtn"
+                type="button"
+                aria-label="Close login window"
+            >
+                ×
+            </button>
+
+
+            <!-- LOGIN -->
+
+            <div id="loginFormContainer">
+
+                <div class="auth-brand">ANY<span>ORDERS</span></div>
+
+                <h2>Welcome Back!</h2>
+
+                <p>Login to continue your ANYORDERS experience.</p>
+
+                <form id="loginForm">
+
+                    <label for="loginEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <label for="loginPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                    <button type="submit">Login</button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <button id="showRegisterBtn" type="button">
+                        Create Account
+                    </button>
+                </p>
+
+            </div>
+
+
+            <!-- REGISTER -->
+
+            <div id="registerFormContainer" style="display:none;">
+
+                <div class="auth-brand">ANY<span>ORDERS</span></div>
+
+                <h2>Create Account</h2>
+
+                <p>Join ANYORDERS today.</p>
+
+                <form id="registerForm">
+
+                    <label for="registerName">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="registerName"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+
+                    <label for="registerEmail">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="registerEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+
+                    <label for="registerPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="registerPassword"
+                        placeholder="Create a password"
+                        required
+                    >
+
+
+                    <label for="confirmPassword">Confirm Password</label>
+
+                    <input
+                        type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm your password"
+                        required
+                    >
+
+                    <button type="submit">Create Account</button>
+
+                </form>
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <button id="showLoginBtn" type="button">
+                        Login
+                    </button>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
